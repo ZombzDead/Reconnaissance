@@ -34,7 +34,7 @@
   
   hackertarget: Online vulnerability scanners and network intelligence to help organizations - https://hackertarget.com 
 
-  Free infostealer intelligence toolset
+  hudsonrock: Free infostealer intelligence toolset - https://www.hudsonrock.com/
 
   hunter: Hunter search engine (Requires an API key, see below.) - https://hunter.io 
   

@@ -33,7 +33,9 @@
   github-code: GitHub code search engine (Requires a GitHub Personal Access Token, see below.) - www.github.com 
   
   hackertarget: Online vulnerability scanners and network intelligence to help organizations - https://hackertarget.com 
-  
+
+  Free infostealer intelligence toolset
+
   hunter: Hunter search engine (Requires an API key, see below.) - https://hunter.io 
   
   hunterhow: Internet search engines for security researchers (Requires an API key, see below.) - https://hunter.how 

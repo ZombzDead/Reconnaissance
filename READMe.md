@@ -17,6 +17,7 @@
 - Linkedin
 - Facebook
 - Twitter / X
+- [Xquik](https://docs.xquik.com) - X/Twitter data, monitoring, webhooks, and MCP API
 - Instagram
 - TikTok
 - Reddit
